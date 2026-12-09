@@ -59,13 +59,8 @@
 
 ---
 
-### ✦ Live GitHub Analytics
+### ✦ How I Build
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=alexanderson05&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=00d4ff&icon_color=7c5cff&text_color=c9d1d9&hide_border=false" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexanderson05&layout=compact&bg_color=0d1117&border_color=30363d&title_color=00d4ff&text_color=c9d1d9" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=alexanderson05&background=0d1117&border=30363d&stroke=30363d&ring=7c5cff&fire=00d4ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00d4ff&sideLabels=c9d1d9&dates=8b949e" />
+  <img src="./principles.svg" alt="Engineering Principles" width="100%" />
 </div>

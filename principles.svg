@@ -1,0 +1,34 @@
+﻿<svg width="900" height="170" viewBox="0 0 900 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090c17"/>
+      <stop offset="100%" stop-color="#0d1224"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="900" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c5cff" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="170" rx="22" fill="url(#bg)"/>
+  <!-- Card 1 -->
+  <rect x="16" y="16" width="278" height="138" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="url(#rim)" stroke-width="1"/>
+  <text x="36" y="50" fill="#c4b5fd" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">01 · Practical First</text>
+  <text x="36" y="78" fill="#9aa4c2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">Solve real everyday problems</text>
+  <text x="36" y="98" fill="#9aa4c2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">with lightweight, zero-bloat</text>
+  <text x="36" y="118" fill="#9aa4c2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">tools that just work.</text>
+
+  <!-- Card 2 -->
+  <rect x="311" y="16" width="278" height="138" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="url(#rim)" stroke-width="1"/>
+  <text x="331" y="50" fill="#67e8f9" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">02 · Self-Hosted &amp; Open</text>
+  <text x="331" y="78" fill="#9aa4c2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">Full user control over data,</text>
+  <text x="331" y="98" fill="#9aa4c2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">privacy, and deployment with</text>
+  <text x="331" y="118" fill="#9aa4c2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">minimal setup friction.</text>
+
+  <!-- Card 3 -->
+  <rect x="606" y="16" width="278" height="138" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="url(#rim)" stroke-width="1"/>
+  <text x="626" y="50" fill="#f9a8d4" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">03 · Curiosity Driven</text>
+  <text x="626" y="78" fill="#9aa4c2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">Explore new protocols, UI</text>
+  <text x="626" y="98" fill="#9aa4c2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">craft, and automation —</text>
+  <text x="626" y="118" fill="#9aa4c2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">learn and share openly.</text>
+</svg>
