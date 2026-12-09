@@ -5,52 +5,45 @@
 <br />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=00D4FF&center=true&vCenter=true&width=620&lines=Building+clean+Chrome+extensions+%26+proxy+tools;Xray-core+%2B+Sing-box+%2B+Cloudflare+Workers;Learning+along+the+way+and+sharing+open-source+projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=00D4FF&center=true&vCenter=true&width=640&lines=Building+things+out+of+curiosity+%26+sharing+open-source+work;Browser+Extensions+%C2%B7+Networking+Tools+%C2%B7+Serverless+Apps;Telegram+%26+Discord+Bots+%C2%B7+Automation+%26+Self-Hosted+Utilities" alt="Typing SVG" />
 </a>
+
+<br />
+
+[![Explore Repositories](https://img.shields.io/badge/Explore_All_Repositories-7c5cff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alexanderson05?tab=repositories)
 
 </div>
 
 ---
 
-### ✦ Featured Projects
+### ✦ What I Build
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/alexanderson05/AlexiRay">
-        <img src="https://raw.githubusercontent.com/alexanderson05/AlexiRay/main/assets/logo.png" width="38" align="left" />
-      </a>
-      <b><a href="https://github.com/alexanderson05/AlexiRay">AlexiRay</a></b> <code>v2.0.0</code><br />
-      <sub>Chrome-only V2Ray / Xray &amp; Sing-box client with a Fluffy Liquid Glass UI, dual-core engine &amp; pre-bundled Xray-core.</sub><br /><br />
-      <a href="https://github.com/alexanderson05/AlexiRay/releases/tag/v2.0.0">
-        <img src="https://img.shields.io/badge/Release-v2.0.0-7c5cff?style=flat-square" />
-      </a>
-      <img src="https://img.shields.io/badge/JavaScript-Python-00d4ff?style=flat-square" />
+      <b>🌐 Browser Extensions &amp; Networking</b><br />
+      <sub>Lightweight Chrome extensions, proxy &amp; tunneling tools, and clean desktop/browser integrations designed for everyday usability.</sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/alexanderson05/AnderX-vpn-bot">AnderX-vpn-bot</a></b><br />
-      <sub>Self-hosted Telegram bot and Mini App for managing VPN subscriptions on Cloudflare Workers and D1.</sub><br /><br />
-      <img src="https://img.shields.io/badge/Cloudflare_Workers-D1-f38020?style=flat-square&logo=cloudflare&logoColor=white" />
-      <img src="https://img.shields.io/badge/Telegram-Mini_App-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
+      <b>🤖 Telegram Bots &amp; Mini Apps</b><br />
+      <sub>Self-hosted bots, admin panels, and interactive Telegram Mini Apps running on serverless edge infrastructure (Cloudflare Workers &amp; D1).</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/alexanderson05/anonymous-bot-admin-panel-mini-app">anonymous-bot-admin-panel-mini-app</a></b><br />
-      <sub>Anonymous Telegram bot + admin panel + Mini App powered by Cloudflare Workers &amp; D1.</sub><br /><br />
-      <img src="https://img.shields.io/badge/JavaScript-Workers-eab308?style=flat-square" />
+      <b>⚡ Automation &amp; Discord Tools</b><br />
+      <sub>Configurable auto-reply assistants, multi-bot suites, and one-command Linux/systemd deployment scripts.</sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/alexanderson05/automantion-alex">automantion-alex</a></b> &amp; <b><a href="https://github.com/alexanderson05/kollbarbot-Discord">kollbarbot-Discord</a></b><br />
-      <sub>Configurable Telegram auto-reply assistant (TypeScript) &amp; Discord bot suite with Ubuntu systemd installer (Python).</sub><br /><br />
-      <img src="https://img.shields.io/badge/TypeScript-Python-3178c6?style=flat-square" />
+      <b>🛠️ Open-Source Utilities</b><br />
+      <sub>Practical, self-contained tools built out of curiosity — feel free to explore, fork, and use any repository below.</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-### ✦ Tech Stack & Tools
+### ✦ Tech Stack & Ecosystem
 
 <div align="center">
 
@@ -66,7 +59,7 @@
 
 ---
 
-### ✦ GitHub Analytics
+### ✦ Live GitHub Analytics
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=alexanderson05&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=00d4ff&icon_color=7c5cff&text_color=c9d1d9&hide_border=false" />
